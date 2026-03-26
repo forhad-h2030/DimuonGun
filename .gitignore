@@ -1,0 +1,11 @@
+*.root
+*.log
+*.tmp
+*.swp
+build/
+mc_gen/scratch
+inst/
+mc_gen_comb/data
+mc_gen/data
+mc_gen_comb/scratch
+mc_gen/scratch
